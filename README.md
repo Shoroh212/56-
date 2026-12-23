@@ -1,4 +1,4 @@
-# 56-
+
 
 
 import pygame
@@ -8,13 +8,13 @@ pygame.init()
 screen = pygame.display.set_mode((800, 600))
 clock = pygame.time.Clock()
 
-# Загружаем кадры анимации
+
 walk_frames = [
     pygame.image.load("Distroyobject.png"),
     pygame.image.load("0.png")
 ]
 
-# Начальные параметры
+
 x = 100
 y = 300
 speed = 5
@@ -52,7 +52,7 @@ while running:
         y += speed
         moving = True
 
-    # Анимация ходьбы
+
     if moving:
         animation_timer += dt
 
@@ -63,7 +63,7 @@ while running:
         current_frame = 0
         animation_timer = 0
 
-    # Отрисовка
+
     screen.fill((30, 30, 30))
 
     screen.blit(walk_frames[current_frame], (x, y))
